@@ -1,0 +1,20 @@
+{
+ "zero-shot pupil only": {
+  "mean_improvement_whole": 36.55842217621049,
+  "mean_improvement_first60": 36.5584220457037,
+  "max_abs_person_diff_pct_points": 4.315500746088219e-06,
+  "mean_abs_person_diff_pct_points": 1.414632642804392e-06
+ },
+ "zero-shot + breathing": {
+  "mean_improvement_whole": 35.67048275132151,
+  "mean_improvement_first60": 35.670482483759535,
+  "max_abs_person_diff_pct_points": 6.521708840523388e-06,
+  "mean_abs_person_diff_pct_points": 1.9246506131054275e-06
+ },
+ "linear pupil only": {
+  "mean_improvement_whole": 50.10609038548104,
+  "mean_improvement_first60": 48.447984614598596,
+  "max_abs_person_diff_pct_points": 5.032036953426278,
+  "mean_abs_person_diff_pct_points": 1.8497933735135126
+ }
+}
