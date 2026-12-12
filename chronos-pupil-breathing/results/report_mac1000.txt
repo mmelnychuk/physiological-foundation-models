@@ -1,0 +1,41 @@
+
+=== validation: pooled persistence MAE 1.0245, predict-zero MAE 0.7894
+  zero-shot, pupil only                            MAE 0.6481  improvement +36.7%  better than persistence 8/8
+  zero-shot, + breathing                           MAE 0.6614  improvement +35.4%  better than persistence 8/8
+  LoRA 400 steps (box CPU), pupil only             MAE 0.5636  improvement +45.0%  better than persistence 8/8
+  LoRA 400 steps (box CPU), + breathing            MAE 0.5539  improvement +45.9%  better than persistence 8/8
+  LoRA 400 steps (box CPU), + shifted breathing    MAE 0.5632  improvement +45.0%  better than persistence 8/8
+  LoRA 1000 steps (Mac MPS), pupil only            MAE 0.5502  improvement +46.3%  better than persistence 8/8
+  LoRA 1000 steps (Mac MPS), + breathing           MAE 0.5389  improvement +47.4%  better than persistence 8/8
+  LoRA 1000 steps (Mac MPS), + shifted breathing   MAE 0.5526  improvement +46.1%  better than persistence 8/8
+  linear ridge, pupil only                         MAE 0.5156  improvement +49.7%  better than persistence 8/8
+  linear ridge, + breathing                        MAE 0.5163  improvement +49.6%  better than persistence 8/8
+  paired LoRA 1000 steps (Mac MPS), + breathing  minus  LoRA 1000 steps (Mac MPS), pupil only: mean MAE diff -0.0112 (negative = second better); second better in 7/8; sign-flip p=0.016
+  paired LoRA 1000 steps (Mac MPS), + breathing  minus  LoRA 1000 steps (Mac MPS), + shifted breathing: mean MAE diff -0.0136 (negative = second better); second better in 8/8; sign-flip p=0.008
+  paired LoRA 1000 steps (Mac MPS), pupil only  minus  LoRA 400 steps (box CPU), pupil only: mean MAE diff -0.0134 (negative = second better); second better in 8/8; sign-flip p=0.008
+  paired LoRA 1000 steps (Mac MPS), + breathing  minus  LoRA 400 steps (box CPU), + breathing: mean MAE diff -0.0149 (negative = second better); second better in 8/8; sign-flip p=0.008
+  paired linear ridge, pupil only  minus  LoRA 1000 steps (Mac MPS), pupil only: mean MAE diff -0.0346 (negative = second better); second better in 7/8; sign-flip p=0.023
+  paired linear ridge, + breathing  minus  LoRA 1000 steps (Mac MPS), + breathing: mean MAE diff -0.0227 (negative = second better); second better in 7/8; sign-flip p=0.078
+  paired LoRA 1000 steps (Mac MPS), pupil only  minus  zero-shot, pupil only: mean MAE diff -0.0980 (negative = second better); second better in 8/8; sign-flip p=0.008
+  paired linear ridge, + breathing  minus  linear ridge, pupil only: mean MAE diff +0.0007 (negative = second better); second better in 5/8; sign-flip p=0.688
+
+=== test: pooled persistence MAE 0.9763, predict-zero MAE 0.7542
+  zero-shot, pupil only                            MAE 0.6181  improvement +36.7%  better than persistence 8/8
+  zero-shot, + breathing                           MAE 0.6226  improvement +36.2%  better than persistence 8/8
+  LoRA 400 steps (box CPU), pupil only             MAE 0.5222  improvement +46.5%  better than persistence 8/8
+  LoRA 400 steps (box CPU), + breathing            MAE 0.5226  improvement +46.5%  better than persistence 8/8
+  LoRA 400 steps (box CPU), + shifted breathing    MAE 0.5220  improvement +46.5%  better than persistence 8/8
+  LoRA 1000 steps (Mac MPS), pupil only            MAE 0.5074  improvement +48.0%  better than persistence 8/8
+  LoRA 1000 steps (Mac MPS), + breathing           MAE 0.5065  improvement +48.1%  better than persistence 8/8
+  LoRA 1000 steps (Mac MPS), + shifted breathing   MAE 0.5087  improvement +47.9%  better than persistence 8/8
+  linear ridge, pupil only                         MAE 0.4804  improvement +50.8%  better than persistence 8/8
+  linear ridge, + breathing                        MAE 0.4844  improvement +50.4%  better than persistence 8/8
+  paired LoRA 1000 steps (Mac MPS), + breathing  minus  LoRA 1000 steps (Mac MPS), pupil only: mean MAE diff -0.0009 (negative = second better); second better in 3/8; sign-flip p=0.906
+  paired LoRA 1000 steps (Mac MPS), + breathing  minus  LoRA 1000 steps (Mac MPS), + shifted breathing: mean MAE diff -0.0023 (negative = second better); second better in 4/8; sign-flip p=0.516
+  paired LoRA 1000 steps (Mac MPS), pupil only  minus  LoRA 400 steps (box CPU), pupil only: mean MAE diff -0.0148 (negative = second better); second better in 8/8; sign-flip p=0.008
+  paired LoRA 1000 steps (Mac MPS), + breathing  minus  LoRA 400 steps (box CPU), + breathing: mean MAE diff -0.0162 (negative = second better); second better in 8/8; sign-flip p=0.008
+  paired linear ridge, pupil only  minus  LoRA 1000 steps (Mac MPS), pupil only: mean MAE diff -0.0270 (negative = second better); second better in 7/8; sign-flip p=0.078
+  paired linear ridge, + breathing  minus  LoRA 1000 steps (Mac MPS), + breathing: mean MAE diff -0.0221 (negative = second better); second better in 7/8; sign-flip p=0.164
+  paired LoRA 1000 steps (Mac MPS), pupil only  minus  zero-shot, pupil only: mean MAE diff -0.1107 (negative = second better); second better in 8/8; sign-flip p=0.008
+  paired linear ridge, + breathing  minus  linear ridge, pupil only: mean MAE diff +0.0040 (negative = second better); second better in 2/8; sign-flip p=0.211
+saved figures
