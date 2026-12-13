@@ -1,0 +1,4 @@
+{"note": "20 complete-Resp participants for the first UBM pilot, chosen 11 Dec 2026 after Michael asked to stop the 74-participant batch early. Includes everything already preprocessed (sub-001, 002, 004, 021) and the two drifty-belt participants (041, 051) so the pilot is not cherry-picked towards clean belts.",
+"train": ["sub-002","sub-004","sub-021","sub-041","sub-026","sub-042","sub-061","sub-064","sub-079","sub-080","sub-082","sub-058"],
+"val": ["sub-001","sub-051","sub-068","sub-087"],
+"test": ["sub-020","sub-025","sub-060","sub-081"]}

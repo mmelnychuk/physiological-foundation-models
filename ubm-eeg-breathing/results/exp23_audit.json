@@ -1,0 +1,4620 @@
+{
+ "per_block": [
+  {
+   "split": "train",
+   "sub": "sub-002",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 27,
+   "n_both": 26
+  },
+  {
+   "split": "train",
+   "sub": "sub-002",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 62,
+   "n_resp": 41,
+   "n_both": 36
+  },
+  {
+   "split": "train",
+   "sub": "sub-002",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 75,
+   "n_eeg": 67,
+   "n_resp": 6,
+   "n_both": 5
+  },
+  {
+   "split": "train",
+   "sub": "sub-002",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 52,
+   "n_resp": 26,
+   "n_both": 15
+  },
+  {
+   "split": "train",
+   "sub": "sub-004",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 65,
+   "n_resp": 17,
+   "n_both": 14
+  },
+  {
+   "split": "train",
+   "sub": "sub-004",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 65,
+   "n_resp": 9,
+   "n_both": 9
+  },
+  {
+   "split": "train",
+   "sub": "sub-004",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 59,
+   "n_resp": 34,
+   "n_both": 27
+  },
+  {
+   "split": "train",
+   "sub": "sub-004",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 58,
+   "n_resp": 31,
+   "n_both": 30
+  },
+  {
+   "split": "train",
+   "sub": "sub-007",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 66,
+   "n_resp": 50,
+   "n_both": 45
+  },
+  {
+   "split": "train",
+   "sub": "sub-007",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 76,
+   "n_eeg": 71,
+   "n_resp": 70,
+   "n_both": 66
+  },
+  {
+   "split": "train",
+   "sub": "sub-007",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 72,
+   "n_resp": 65,
+   "n_both": 65
+  },
+  {
+   "split": "train",
+   "sub": "sub-007",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 70,
+   "n_resp": 60,
+   "n_both": 59
+  },
+  {
+   "split": "train",
+   "sub": "sub-008",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 54,
+   "n_both": 53
+  },
+  {
+   "split": "train",
+   "sub": "sub-008",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 75,
+   "n_eeg": 75,
+   "n_resp": 60,
+   "n_both": 60
+  },
+  {
+   "split": "train",
+   "sub": "sub-008",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 42,
+   "n_both": 41
+  },
+  {
+   "split": "train",
+   "sub": "sub-008",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 39,
+   "n_both": 37
+  },
+  {
+   "split": "train",
+   "sub": "sub-018",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 75,
+   "n_eeg": 75,
+   "n_resp": 62,
+   "n_both": 62
+  },
+  {
+   "split": "train",
+   "sub": "sub-018",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 72,
+   "n_resp": 58,
+   "n_both": 58
+  },
+  {
+   "split": "train",
+   "sub": "sub-018",
+   "task": "think1",
+   "group": "meditator",
+   "exists": false
+  },
+  {
+   "split": "train",
+   "sub": "sub-018",
+   "task": "think2",
+   "group": "meditator",
+   "exists": false
+  },
+  {
+   "split": "train",
+   "sub": "sub-019",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 65,
+   "n_both": 65
+  },
+  {
+   "split": "train",
+   "sub": "sub-019",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 72,
+   "n_resp": 63,
+   "n_both": 63
+  },
+  {
+   "split": "train",
+   "sub": "sub-019",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 9,
+   "n_both": 9
+  },
+  {
+   "split": "train",
+   "sub": "sub-019",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 15,
+   "n_both": 14
+  },
+  {
+   "split": "train",
+   "sub": "sub-020",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 41,
+   "n_both": 39
+  },
+  {
+   "split": "train",
+   "sub": "sub-020",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 73,
+   "n_resp": 26,
+   "n_both": 26
+  },
+  {
+   "split": "train",
+   "sub": "sub-020",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 72,
+   "n_resp": 68,
+   "n_both": 67
+  },
+  {
+   "split": "train",
+   "sub": "sub-020",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 49,
+   "n_both": 48
+  },
+  {
+   "split": "train",
+   "sub": "sub-021",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 56,
+   "n_both": 50
+  },
+  {
+   "split": "train",
+   "sub": "sub-021",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 76,
+   "n_eeg": 72,
+   "n_resp": 30,
+   "n_both": 29
+  },
+  {
+   "split": "train",
+   "sub": "sub-021",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 67,
+   "n_resp": 71,
+   "n_both": 66
+  },
+  {
+   "split": "train",
+   "sub": "sub-021",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 69,
+   "n_both": 64
+  },
+  {
+   "split": "train",
+   "sub": "sub-022",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 57,
+   "n_both": 53
+  },
+  {
+   "split": "train",
+   "sub": "sub-022",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 45,
+   "n_both": 43
+  },
+  {
+   "split": "train",
+   "sub": "sub-022",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 37,
+   "n_both": 34
+  },
+  {
+   "split": "train",
+   "sub": "sub-022",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 65,
+   "n_resp": 25,
+   "n_both": 25
+  },
+  {
+   "split": "train",
+   "sub": "sub-023",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 70,
+   "n_resp": 70,
+   "n_both": 68
+  },
+  {
+   "split": "train",
+   "sub": "sub-023",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 54,
+   "n_both": 52
+  },
+  {
+   "split": "train",
+   "sub": "sub-023",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 74,
+   "n_eeg": 73,
+   "n_resp": 49,
+   "n_both": 48
+  },
+  {
+   "split": "train",
+   "sub": "sub-023",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 86,
+   "n_eeg": 86,
+   "n_resp": 52,
+   "n_both": 52
+  },
+  {
+   "split": "train",
+   "sub": "sub-025",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 64,
+   "n_resp": 12,
+   "n_both": 8
+  },
+  {
+   "split": "train",
+   "sub": "sub-025",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 62,
+   "n_resp": 11,
+   "n_both": 9
+  },
+  {
+   "split": "train",
+   "sub": "sub-025",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 64,
+   "n_resp": 23,
+   "n_both": 22
+  },
+  {
+   "split": "train",
+   "sub": "sub-025",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 69,
+   "n_resp": 23,
+   "n_both": 23
+  },
+  {
+   "split": "train",
+   "sub": "sub-027",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 67,
+   "n_resp": 14,
+   "n_both": 13
+  },
+  {
+   "split": "train",
+   "sub": "sub-027",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 8,
+   "n_both": 8
+  },
+  {
+   "split": "train",
+   "sub": "sub-027",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 23,
+   "n_both": 23
+  },
+  {
+   "split": "train",
+   "sub": "sub-027",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 67,
+   "n_resp": 14,
+   "n_both": 13
+  },
+  {
+   "split": "train",
+   "sub": "sub-041",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 63,
+   "n_resp": 14,
+   "n_both": 13
+  },
+  {
+   "split": "train",
+   "sub": "sub-041",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 57,
+   "n_resp": 15,
+   "n_both": 14
+  },
+  {
+   "split": "train",
+   "sub": "sub-041",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 63,
+   "n_resp": 7,
+   "n_both": 6
+  },
+  {
+   "split": "train",
+   "sub": "sub-041",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 60,
+   "n_resp": 7,
+   "n_both": 6
+  },
+  {
+   "split": "train",
+   "sub": "sub-043",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 56,
+   "n_resp": 30,
+   "n_both": 24
+  },
+  {
+   "split": "train",
+   "sub": "sub-043",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 22,
+   "n_both": 21
+  },
+  {
+   "split": "train",
+   "sub": "sub-043",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 59,
+   "n_resp": 1,
+   "n_both": 1
+  },
+  {
+   "split": "train",
+   "sub": "sub-043",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 80,
+   "n_eeg": 66,
+   "n_resp": 17,
+   "n_both": 16
+  },
+  {
+   "split": "train",
+   "sub": "sub-044",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 57,
+   "n_resp": 11,
+   "n_both": 10
+  },
+  {
+   "split": "train",
+   "sub": "sub-044",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 44,
+   "n_resp": 14,
+   "n_both": 8
+  },
+  {
+   "split": "train",
+   "sub": "sub-044",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 54,
+   "n_resp": 17,
+   "n_both": 16
+  },
+  {
+   "split": "train",
+   "sub": "sub-044",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 41,
+   "n_resp": 11,
+   "n_both": 9
+  },
+  {
+   "split": "train",
+   "sub": "sub-045",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 59,
+   "n_both": 58
+  },
+  {
+   "split": "train",
+   "sub": "sub-045",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 53,
+   "n_both": 52
+  },
+  {
+   "split": "train",
+   "sub": "sub-045",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 74,
+   "n_eeg": 72,
+   "n_resp": 34,
+   "n_both": 34
+  },
+  {
+   "split": "train",
+   "sub": "sub-045",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 31,
+   "n_both": 31
+  },
+  {
+   "split": "train",
+   "sub": "sub-046",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 16,
+   "n_both": 15
+  },
+  {
+   "split": "train",
+   "sub": "sub-046",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 62,
+   "n_resp": 6,
+   "n_both": 5
+  },
+  {
+   "split": "train",
+   "sub": "sub-046",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 64,
+   "n_resp": 24,
+   "n_both": 19
+  },
+  {
+   "split": "train",
+   "sub": "sub-046",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 17,
+   "n_both": 16
+  },
+  {
+   "split": "train",
+   "sub": "sub-047",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 83,
+   "n_eeg": 70,
+   "n_resp": 12,
+   "n_both": 11
+  },
+  {
+   "split": "train",
+   "sub": "sub-047",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 64,
+   "n_resp": 5,
+   "n_both": 4
+  },
+  {
+   "split": "train",
+   "sub": "sub-047",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 61,
+   "n_resp": 20,
+   "n_both": 17
+  },
+  {
+   "split": "train",
+   "sub": "sub-047",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 15,
+   "n_both": 14
+  },
+  {
+   "split": "train",
+   "sub": "sub-049",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 21,
+   "n_both": 19
+  },
+  {
+   "split": "train",
+   "sub": "sub-049",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 34,
+   "n_both": 32
+  },
+  {
+   "split": "train",
+   "sub": "sub-049",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 39,
+   "n_both": 37
+  },
+  {
+   "split": "train",
+   "sub": "sub-049",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 61,
+   "n_resp": 42,
+   "n_both": 39
+  },
+  {
+   "split": "train",
+   "sub": "sub-051",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 8,
+   "n_both": 7
+  },
+  {
+   "split": "train",
+   "sub": "sub-051",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 4,
+   "n_both": 4
+  },
+  {
+   "split": "train",
+   "sub": "sub-051",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 4,
+   "n_both": 4
+  },
+  {
+   "split": "train",
+   "sub": "sub-051",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 7,
+   "n_both": 7
+  },
+  {
+   "split": "train",
+   "sub": "sub-052",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 71,
+   "n_resp": 51,
+   "n_both": 50
+  },
+  {
+   "split": "train",
+   "sub": "sub-052",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 54,
+   "n_both": 51
+  },
+  {
+   "split": "train",
+   "sub": "sub-052",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 57,
+   "n_both": 57
+  },
+  {
+   "split": "train",
+   "sub": "sub-052",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 45,
+   "n_both": 44
+  },
+  {
+   "split": "train",
+   "sub": "sub-058",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 57,
+   "n_resp": 28,
+   "n_both": 24
+  },
+  {
+   "split": "train",
+   "sub": "sub-058",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 61,
+   "n_resp": 23,
+   "n_both": 16
+  },
+  {
+   "split": "train",
+   "sub": "sub-058",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 66,
+   "n_resp": 41,
+   "n_both": 38
+  },
+  {
+   "split": "train",
+   "sub": "sub-058",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 74,
+   "n_eeg": 65,
+   "n_resp": 18,
+   "n_both": 16
+  },
+  {
+   "split": "train",
+   "sub": "sub-060",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 49,
+   "n_both": 48
+  },
+  {
+   "split": "train",
+   "sub": "sub-060",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 46,
+   "n_both": 45
+  },
+  {
+   "split": "train",
+   "sub": "sub-060",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 57,
+   "n_both": 56
+  },
+  {
+   "split": "train",
+   "sub": "sub-060",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 62,
+   "n_resp": 47,
+   "n_both": 40
+  },
+  {
+   "split": "train",
+   "sub": "sub-061",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 51,
+   "n_both": 48
+  },
+  {
+   "split": "train",
+   "sub": "sub-061",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 55,
+   "n_both": 53
+  },
+  {
+   "split": "train",
+   "sub": "sub-061",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 70,
+   "n_resp": 40,
+   "n_both": 39
+  },
+  {
+   "split": "train",
+   "sub": "sub-061",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 44,
+   "n_both": 43
+  },
+  {
+   "split": "train",
+   "sub": "sub-063",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 56,
+   "n_resp": 19,
+   "n_both": 16
+  },
+  {
+   "split": "train",
+   "sub": "sub-063",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 61,
+   "n_resp": 18,
+   "n_both": 16
+  },
+  {
+   "split": "train",
+   "sub": "sub-063",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 54,
+   "n_resp": 8,
+   "n_both": 6
+  },
+  {
+   "split": "train",
+   "sub": "sub-063",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 52,
+   "n_resp": 9,
+   "n_both": 7
+  },
+  {
+   "split": "train",
+   "sub": "sub-064",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 60,
+   "n_both": 55
+  },
+  {
+   "split": "train",
+   "sub": "sub-064",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 57,
+   "n_both": 55
+  },
+  {
+   "split": "train",
+   "sub": "sub-064",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 67,
+   "n_resp": 59,
+   "n_both": 55
+  },
+  {
+   "split": "train",
+   "sub": "sub-064",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 75,
+   "n_eeg": 73,
+   "n_resp": 46,
+   "n_both": 44
+  },
+  {
+   "split": "train",
+   "sub": "sub-065",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 72,
+   "n_resp": 21,
+   "n_both": 21
+  },
+  {
+   "split": "train",
+   "sub": "sub-065",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 87,
+   "n_eeg": 87,
+   "n_resp": 23,
+   "n_both": 23
+  },
+  {
+   "split": "train",
+   "sub": "sub-065",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 14,
+   "n_both": 14
+  },
+  {
+   "split": "train",
+   "sub": "sub-065",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 12,
+   "n_both": 12
+  },
+  {
+   "split": "train",
+   "sub": "sub-068",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 21,
+   "n_both": 20
+  },
+  {
+   "split": "train",
+   "sub": "sub-068",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 62,
+   "n_resp": 14,
+   "n_both": 12
+  },
+  {
+   "split": "train",
+   "sub": "sub-068",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 15,
+   "n_both": 15
+  },
+  {
+   "split": "train",
+   "sub": "sub-068",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 56,
+   "n_resp": 11,
+   "n_both": 8
+  },
+  {
+   "split": "train",
+   "sub": "sub-069",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 47,
+   "n_both": 46
+  },
+  {
+   "split": "train",
+   "sub": "sub-069",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 20,
+   "n_both": 19
+  },
+  {
+   "split": "train",
+   "sub": "sub-069",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 7,
+   "n_both": 7
+  },
+  {
+   "split": "train",
+   "sub": "sub-069",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 61,
+   "n_resp": 18,
+   "n_both": 17
+  },
+  {
+   "split": "train",
+   "sub": "sub-072",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 64,
+   "n_resp": 44,
+   "n_both": 39
+  },
+  {
+   "split": "train",
+   "sub": "sub-072",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 57,
+   "n_resp": 10,
+   "n_both": 8
+  },
+  {
+   "split": "train",
+   "sub": "sub-072",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 54,
+   "n_resp": 17,
+   "n_both": 17
+  },
+  {
+   "split": "train",
+   "sub": "sub-072",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 54,
+   "n_resp": 28,
+   "n_both": 27
+  },
+  {
+   "split": "train",
+   "sub": "sub-073",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 5,
+   "n_both": 5
+  },
+  {
+   "split": "train",
+   "sub": "sub-073",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 31,
+   "n_both": 30
+  },
+  {
+   "split": "train",
+   "sub": "sub-073",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 6,
+   "n_both": 5
+  },
+  {
+   "split": "train",
+   "sub": "sub-073",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 58,
+   "n_resp": 9,
+   "n_both": 3
+  },
+  {
+   "split": "train",
+   "sub": "sub-074",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 2,
+   "n_both": 2
+  },
+  {
+   "split": "train",
+   "sub": "sub-074",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 17,
+   "n_both": 17
+  },
+  {
+   "split": "train",
+   "sub": "sub-074",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 42,
+   "n_both": 41
+  },
+  {
+   "split": "train",
+   "sub": "sub-074",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 23,
+   "n_both": 23
+  },
+  {
+   "split": "train",
+   "sub": "sub-075",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 44,
+   "n_both": 42
+  },
+  {
+   "split": "train",
+   "sub": "sub-075",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 33,
+   "n_both": 33
+  },
+  {
+   "split": "train",
+   "sub": "sub-075",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 21,
+   "n_both": 20
+  },
+  {
+   "split": "train",
+   "sub": "sub-075",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 19,
+   "n_both": 19
+  },
+  {
+   "split": "train",
+   "sub": "sub-077",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 2,
+   "n_both": 2
+  },
+  {
+   "split": "train",
+   "sub": "sub-077",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 21,
+   "n_both": 21
+  },
+  {
+   "split": "train",
+   "sub": "sub-077",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 24,
+   "n_both": 22
+  },
+  {
+   "split": "train",
+   "sub": "sub-077",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 13,
+   "n_both": 12
+  },
+  {
+   "split": "train",
+   "sub": "sub-078",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 28,
+   "n_both": 28
+  },
+  {
+   "split": "train",
+   "sub": "sub-078",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 29,
+   "n_both": 26
+  },
+  {
+   "split": "train",
+   "sub": "sub-078",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 10,
+   "n_both": 10
+  },
+  {
+   "split": "train",
+   "sub": "sub-078",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 66,
+   "n_resp": 12,
+   "n_both": 10
+  },
+  {
+   "split": "train",
+   "sub": "sub-080",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 46,
+   "n_both": 44
+  },
+  {
+   "split": "train",
+   "sub": "sub-080",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 76,
+   "n_eeg": 74,
+   "n_resp": 2,
+   "n_both": 2
+  },
+  {
+   "split": "train",
+   "sub": "sub-080",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 6,
+   "n_both": 6
+  },
+  {
+   "split": "train",
+   "sub": "sub-080",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 69,
+   "n_resp": 0,
+   "n_both": 0
+  },
+  {
+   "split": "train",
+   "sub": "sub-081",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 54,
+   "n_both": 52
+  },
+  {
+   "split": "train",
+   "sub": "sub-081",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 68,
+   "n_resp": 24,
+   "n_both": 24
+  },
+  {
+   "split": "train",
+   "sub": "sub-081",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 70,
+   "n_resp": 10,
+   "n_both": 10
+  },
+  {
+   "split": "train",
+   "sub": "sub-081",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 8,
+   "n_both": 7
+  },
+  {
+   "split": "train",
+   "sub": "sub-083",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 60,
+   "n_resp": 10,
+   "n_both": 7
+  },
+  {
+   "split": "train",
+   "sub": "sub-083",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 61,
+   "n_resp": 15,
+   "n_both": 13
+  },
+  {
+   "split": "train",
+   "sub": "sub-083",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 63,
+   "n_resp": 67,
+   "n_both": 59
+  },
+  {
+   "split": "train",
+   "sub": "sub-083",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 62,
+   "n_resp": 64,
+   "n_both": 53
+  },
+  {
+   "split": "train",
+   "sub": "sub-085",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 20,
+   "n_both": 20
+  },
+  {
+   "split": "train",
+   "sub": "sub-085",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 23,
+   "n_both": 23
+  },
+  {
+   "split": "train",
+   "sub": "sub-085",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 64,
+   "n_resp": 9,
+   "n_both": 8
+  },
+  {
+   "split": "train",
+   "sub": "sub-085",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 9,
+   "n_both": 8
+  },
+  {
+   "split": "train",
+   "sub": "sub-087",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 59,
+   "n_resp": 24,
+   "n_both": 24
+  },
+  {
+   "split": "train",
+   "sub": "sub-087",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 63,
+   "n_resp": 24,
+   "n_both": 19
+  },
+  {
+   "split": "train",
+   "sub": "sub-087",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 55,
+   "n_resp": 61,
+   "n_both": 49
+  },
+  {
+   "split": "train",
+   "sub": "sub-087",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 64,
+   "n_resp": 49,
+   "n_both": 44
+  },
+  {
+   "split": "train",
+   "sub": "sub-088",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 59,
+   "n_resp": 63,
+   "n_both": 52
+  },
+  {
+   "split": "train",
+   "sub": "sub-088",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 55,
+   "n_resp": 60,
+   "n_both": 48
+  },
+  {
+   "split": "train",
+   "sub": "sub-088",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 83,
+   "n_eeg": 75,
+   "n_resp": 72,
+   "n_both": 66
+  },
+  {
+   "split": "train",
+   "sub": "sub-088",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 61,
+   "n_resp": 63,
+   "n_both": 55
+  },
+  {
+   "split": "train",
+   "sub": "sub-090",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 35,
+   "n_both": 35
+  },
+  {
+   "split": "train",
+   "sub": "sub-090",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 38,
+   "n_both": 35
+  },
+  {
+   "split": "train",
+   "sub": "sub-090",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 45,
+   "n_both": 45
+  },
+  {
+   "split": "train",
+   "sub": "sub-090",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 49,
+   "n_resp": 34,
+   "n_both": 24
+  },
+  {
+   "split": "train",
+   "sub": "sub-091",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 34,
+   "n_both": 32
+  },
+  {
+   "split": "train",
+   "sub": "sub-091",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 63,
+   "n_resp": 16,
+   "n_both": 13
+  },
+  {
+   "split": "train",
+   "sub": "sub-091",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 49,
+   "n_both": 47
+  },
+  {
+   "split": "train",
+   "sub": "sub-091",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 22,
+   "n_both": 21
+  },
+  {
+   "split": "train",
+   "sub": "sub-092",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 64,
+   "n_resp": 25,
+   "n_both": 24
+  },
+  {
+   "split": "train",
+   "sub": "sub-092",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 36,
+   "n_both": 34
+  },
+  {
+   "split": "train",
+   "sub": "sub-092",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 12,
+   "n_both": 12
+  },
+  {
+   "split": "train",
+   "sub": "sub-092",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 22,
+   "n_both": 21
+  },
+  {
+   "split": "train",
+   "sub": "sub-094",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 77,
+   "n_eeg": 61,
+   "n_resp": 61,
+   "n_both": 49
+  },
+  {
+   "split": "train",
+   "sub": "sub-094",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 59,
+   "n_resp": 39,
+   "n_both": 30
+  },
+  {
+   "split": "train",
+   "sub": "sub-094",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 55,
+   "n_resp": 37,
+   "n_both": 31
+  },
+  {
+   "split": "train",
+   "sub": "sub-094",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 53,
+   "n_resp": 8,
+   "n_both": 7
+  },
+  {
+   "split": "train",
+   "sub": "sub-095",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 57,
+   "n_resp": 36,
+   "n_both": 27
+  },
+  {
+   "split": "train",
+   "sub": "sub-095",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 52,
+   "n_resp": 24,
+   "n_both": 19
+  },
+  {
+   "split": "train",
+   "sub": "sub-095",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 53,
+   "n_resp": 16,
+   "n_both": 12
+  },
+  {
+   "split": "train",
+   "sub": "sub-095",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 56,
+   "n_resp": 37,
+   "n_both": 29
+  },
+  {
+   "split": "train",
+   "sub": "sub-096",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 58,
+   "n_both": 58
+  },
+  {
+   "split": "train",
+   "sub": "sub-096",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 27,
+   "n_both": 26
+  },
+  {
+   "split": "train",
+   "sub": "sub-096",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 24,
+   "n_both": 20
+  },
+  {
+   "split": "train",
+   "sub": "sub-096",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 52,
+   "n_resp": 23,
+   "n_both": 17
+  },
+  {
+   "split": "train",
+   "sub": "sub-097",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 61,
+   "n_resp": 21,
+   "n_both": 15
+  },
+  {
+   "split": "train",
+   "sub": "sub-097",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 9,
+   "n_both": 8
+  },
+  {
+   "split": "train",
+   "sub": "sub-097",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 49,
+   "n_both": 48
+  },
+  {
+   "split": "train",
+   "sub": "sub-097",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 63,
+   "n_resp": 8,
+   "n_both": 8
+  },
+  {
+   "split": "val",
+   "sub": "sub-001",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 24,
+   "n_both": 24
+  },
+  {
+   "split": "val",
+   "sub": "sub-001",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 62,
+   "n_resp": 15,
+   "n_both": 14
+  },
+  {
+   "split": "val",
+   "sub": "sub-001",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 40,
+   "n_both": 40
+  },
+  {
+   "split": "val",
+   "sub": "sub-001",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 26,
+   "n_both": 23
+  },
+  {
+   "split": "val",
+   "sub": "sub-006",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 79,
+   "n_eeg": 78,
+   "n_resp": 22,
+   "n_both": 21
+  },
+  {
+   "split": "val",
+   "sub": "sub-006",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 68,
+   "n_resp": 21,
+   "n_both": 19
+  },
+  {
+   "split": "val",
+   "sub": "sub-006",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 11,
+   "n_both": 11
+  },
+  {
+   "split": "val",
+   "sub": "sub-006",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 68,
+   "n_resp": 8,
+   "n_both": 8
+  },
+  {
+   "split": "val",
+   "sub": "sub-024",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 67,
+   "n_resp": 3,
+   "n_both": 3
+  },
+  {
+   "split": "val",
+   "sub": "sub-024",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 11,
+   "n_both": 11
+  },
+  {
+   "split": "val",
+   "sub": "sub-024",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 57,
+   "n_resp": 17,
+   "n_both": 15
+  },
+  {
+   "split": "val",
+   "sub": "sub-024",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 59,
+   "n_resp": 13,
+   "n_both": 12
+  },
+  {
+   "split": "val",
+   "sub": "sub-026",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 85,
+   "n_eeg": 84,
+   "n_resp": 21,
+   "n_both": 21
+  },
+  {
+   "split": "val",
+   "sub": "sub-026",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 71,
+   "n_resp": 46,
+   "n_both": 45
+  },
+  {
+   "split": "val",
+   "sub": "sub-026",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 3,
+   "n_both": 3
+  },
+  {
+   "split": "val",
+   "sub": "sub-026",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 6,
+   "n_both": 6
+  },
+  {
+   "split": "val",
+   "sub": "sub-055",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 66,
+   "n_resp": 45,
+   "n_both": 45
+  },
+  {
+   "split": "val",
+   "sub": "sub-055",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 43,
+   "n_both": 43
+  },
+  {
+   "split": "val",
+   "sub": "sub-055",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 75,
+   "n_eeg": 73,
+   "n_resp": 18,
+   "n_both": 18
+  },
+  {
+   "split": "val",
+   "sub": "sub-055",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 8,
+   "n_both": 8
+  },
+  {
+   "split": "val",
+   "sub": "sub-059",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 22,
+   "n_both": 20
+  },
+  {
+   "split": "val",
+   "sub": "sub-059",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 32,
+   "n_both": 32
+  },
+  {
+   "split": "val",
+   "sub": "sub-059",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 61,
+   "n_resp": 9,
+   "n_both": 8
+  },
+  {
+   "split": "val",
+   "sub": "sub-059",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 59,
+   "n_resp": 10,
+   "n_both": 10
+  },
+  {
+   "split": "val",
+   "sub": "sub-067",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 7,
+   "n_both": 6
+  },
+  {
+   "split": "val",
+   "sub": "sub-067",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 16,
+   "n_both": 16
+  },
+  {
+   "split": "val",
+   "sub": "sub-067",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 7,
+   "n_both": 6
+  },
+  {
+   "split": "val",
+   "sub": "sub-067",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 58,
+   "n_resp": 1,
+   "n_both": 1
+  },
+  {
+   "split": "val",
+   "sub": "sub-071",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 64,
+   "n_resp": 11,
+   "n_both": 10
+  },
+  {
+   "split": "val",
+   "sub": "sub-071",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 74,
+   "n_eeg": 67,
+   "n_resp": 6,
+   "n_both": 5
+  },
+  {
+   "split": "val",
+   "sub": "sub-071",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 16,
+   "n_both": 15
+  },
+  {
+   "split": "val",
+   "sub": "sub-071",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 69,
+   "n_resp": 7,
+   "n_both": 7
+  },
+  {
+   "split": "val",
+   "sub": "sub-076",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 55,
+   "n_resp": 53,
+   "n_both": 41
+  },
+  {
+   "split": "val",
+   "sub": "sub-076",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 35,
+   "n_both": 35
+  },
+  {
+   "split": "val",
+   "sub": "sub-076",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 51,
+   "n_both": 50
+  },
+  {
+   "split": "val",
+   "sub": "sub-076",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 58,
+   "n_both": 57
+  },
+  {
+   "split": "val",
+   "sub": "sub-079",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 69,
+   "n_resp": 6,
+   "n_both": 6
+  },
+  {
+   "split": "val",
+   "sub": "sub-079",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 67,
+   "n_both": 67
+  },
+  {
+   "split": "val",
+   "sub": "sub-079",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 66,
+   "n_resp": 16,
+   "n_both": 16
+  },
+  {
+   "split": "val",
+   "sub": "sub-079",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 70,
+   "n_resp": 24,
+   "n_both": 23
+  },
+  {
+   "split": "val",
+   "sub": "sub-084",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 61,
+   "n_resp": 46,
+   "n_both": 37
+  },
+  {
+   "split": "val",
+   "sub": "sub-084",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 13,
+   "n_both": 12
+  },
+  {
+   "split": "val",
+   "sub": "sub-084",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 63,
+   "n_resp": 18,
+   "n_both": 16
+  },
+  {
+   "split": "val",
+   "sub": "sub-084",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 21,
+   "n_both": 17
+  },
+  {
+   "split": "test",
+   "sub": "sub-005",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 50,
+   "n_resp": 21,
+   "n_both": 17
+  },
+  {
+   "split": "test",
+   "sub": "sub-005",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 78,
+   "n_eeg": 68,
+   "n_resp": 25,
+   "n_both": 21
+  },
+  {
+   "split": "test",
+   "sub": "sub-005",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 58,
+   "n_resp": 3,
+   "n_both": 2
+  },
+  {
+   "split": "test",
+   "sub": "sub-005",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 51,
+   "n_resp": 2,
+   "n_both": 1
+  },
+  {
+   "split": "test",
+   "sub": "sub-028",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 61,
+   "n_resp": 28,
+   "n_both": 23
+  },
+  {
+   "split": "test",
+   "sub": "sub-028",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 75,
+   "n_eeg": 58,
+   "n_resp": 39,
+   "n_both": 33
+  },
+  {
+   "split": "test",
+   "sub": "sub-028",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 78,
+   "n_eeg": 68,
+   "n_resp": 2,
+   "n_both": 2
+  },
+  {
+   "split": "test",
+   "sub": "sub-028",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 15,
+   "n_both": 15
+  },
+  {
+   "split": "test",
+   "sub": "sub-042",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 75,
+   "n_eeg": 68,
+   "n_resp": 21,
+   "n_both": 20
+  },
+  {
+   "split": "test",
+   "sub": "sub-042",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 64,
+   "n_resp": 30,
+   "n_both": 26
+  },
+  {
+   "split": "test",
+   "sub": "sub-042",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 64,
+   "n_resp": 7,
+   "n_both": 5
+  },
+  {
+   "split": "test",
+   "sub": "sub-042",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 68,
+   "n_resp": 26,
+   "n_both": 26
+  },
+  {
+   "split": "test",
+   "sub": "sub-053",
+   "task": "med1breath",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 64,
+   "n_resp": 16,
+   "n_both": 16
+  },
+  {
+   "split": "test",
+   "sub": "sub-053",
+   "task": "med2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 64,
+   "n_resp": 18,
+   "n_both": 14
+  },
+  {
+   "split": "test",
+   "sub": "sub-053",
+   "task": "think1",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 7,
+   "n_both": 7
+  },
+  {
+   "split": "test",
+   "sub": "sub-053",
+   "task": "think2",
+   "group": "control",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 74,
+   "n_eeg": 66,
+   "n_resp": 8,
+   "n_both": 7
+  },
+  {
+   "split": "test",
+   "sub": "sub-062",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 79,
+   "n_eeg": 74,
+   "n_resp": 39,
+   "n_both": 36
+  },
+  {
+   "split": "test",
+   "sub": "sub-062",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 29,
+   "n_both": 27
+  },
+  {
+   "split": "test",
+   "sub": "sub-062",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 26,
+   "n_both": 26
+  },
+  {
+   "split": "test",
+   "sub": "sub-062",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 67,
+   "n_resp": 4,
+   "n_both": 4
+  },
+  {
+   "split": "test",
+   "sub": "sub-070",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 42,
+   "n_both": 39
+  },
+  {
+   "split": "test",
+   "sub": "sub-070",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 25,
+   "n_both": 25
+  },
+  {
+   "split": "test",
+   "sub": "sub-070",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 76,
+   "n_eeg": 74,
+   "n_resp": 52,
+   "n_both": 51
+  },
+  {
+   "split": "test",
+   "sub": "sub-070",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 64,
+   "n_resp": 54,
+   "n_both": 46
+  },
+  {
+   "split": "test",
+   "sub": "sub-082",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 90,
+   "n_eeg": 85,
+   "n_resp": 42,
+   "n_both": 38
+  },
+  {
+   "split": "test",
+   "sub": "sub-082",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 47,
+   "n_resp": 36,
+   "n_both": 23
+  },
+  {
+   "split": "test",
+   "sub": "sub-082",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 75,
+   "n_eeg": 58,
+   "n_resp": 29,
+   "n_both": 26
+  },
+  {
+   "split": "test",
+   "sub": "sub-082",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 72,
+   "n_eeg": 56,
+   "n_resp": 32,
+   "n_both": 31
+  },
+  {
+   "split": "test",
+   "sub": "sub-086",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 70,
+   "n_resp": 40,
+   "n_both": 39
+  },
+  {
+   "split": "test",
+   "sub": "sub-086",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 65,
+   "n_resp": 67,
+   "n_both": 61
+  },
+  {
+   "split": "test",
+   "sub": "sub-086",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 69,
+   "n_resp": 3,
+   "n_both": 3
+  },
+  {
+   "split": "test",
+   "sub": "sub-086",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 62,
+   "n_resp": 13,
+   "n_both": 13
+  },
+  {
+   "split": "test",
+   "sub": "sub-089",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 62,
+   "n_resp": 11,
+   "n_both": 11
+  },
+  {
+   "split": "test",
+   "sub": "sub-089",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 62,
+   "n_resp": 0,
+   "n_both": 0
+  },
+  {
+   "split": "test",
+   "sub": "sub-089",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 66,
+   "n_resp": 13,
+   "n_both": 12
+  },
+  {
+   "split": "test",
+   "sub": "sub-089",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 64,
+   "n_resp": 16,
+   "n_both": 15
+  },
+  {
+   "split": "test",
+   "sub": "sub-093",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 56,
+   "n_resp": 23,
+   "n_both": 18
+  },
+  {
+   "split": "test",
+   "sub": "sub-093",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 57,
+   "n_resp": 8,
+   "n_both": 6
+  },
+  {
+   "split": "test",
+   "sub": "sub-093",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 60,
+   "n_resp": 6,
+   "n_both": 6
+  },
+  {
+   "split": "test",
+   "sub": "sub-093",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 56,
+   "n_resp": 13,
+   "n_both": 9
+  },
+  {
+   "split": "test",
+   "sub": "sub-098",
+   "task": "med1breath",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 73,
+   "n_eeg": 73,
+   "n_resp": 46,
+   "n_both": 46
+  },
+  {
+   "split": "test",
+   "sub": "sub-098",
+   "task": "med2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 58,
+   "n_resp": 46,
+   "n_both": 37
+  },
+  {
+   "split": "test",
+   "sub": "sub-098",
+   "task": "think1",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 68,
+   "n_resp": 30,
+   "n_both": 27
+  },
+  {
+   "split": "test",
+   "sub": "sub-098",
+   "task": "think2",
+   "group": "meditator",
+   "exists": true,
+   "has_resp": true,
+   "n_all": 71,
+   "n_eeg": 71,
+   "n_resp": 23,
+   "n_both": 23
+  }
+ ],
+ "table": {
+  "train": {
+   "all": {
+    "med1breath": {
+     "blocks": 48,
+     "n_all": 3440,
+     "n_eeg": 3164,
+     "n_both": 1538
+    },
+    "med2": {
+     "blocks": 48,
+     "n_all": 3456,
+     "n_eeg": 3165,
+     "n_both": 1318
+    },
+    "think1": {
+     "blocks": 47,
+     "n_all": 3374,
+     "n_eeg": 3100,
+     "n_both": 1356
+    },
+    "think2": {
+     "blocks": 47,
+     "n_all": 3380,
+     "n_eeg": 3001,
+     "n_both": 1137
+    }
+   },
+   "meditator": {
+    "med1breath": {
+     "blocks": 37,
+     "n_all": 2644,
+     "n_eeg": 2443,
+     "n_both": 1310
+    },
+    "med2": {
+     "blocks": 37,
+     "n_all": 2672,
+     "n_eeg": 2468,
+     "n_both": 1110
+    },
+    "think1": {
+     "blocks": 36,
+     "n_all": 2586,
+     "n_eeg": 2388,
+     "n_both": 1120
+    },
+    "think2": {
+     "blocks": 36,
+     "n_all": 2587,
+     "n_eeg": 2300,
+     "n_both": 919
+    }
+   },
+   "control": {
+    "med1breath": {
+     "blocks": 11,
+     "n_all": 796,
+     "n_eeg": 721,
+     "n_both": 228
+    },
+    "med2": {
+     "blocks": 11,
+     "n_all": 784,
+     "n_eeg": 697,
+     "n_both": 208
+    },
+    "think1": {
+     "blocks": 11,
+     "n_all": 788,
+     "n_eeg": 712,
+     "n_both": 236
+    },
+    "think2": {
+     "blocks": 11,
+     "n_all": 793,
+     "n_eeg": 701,
+     "n_both": 218
+    }
+   }
+  },
+  "val": {
+   "all": {
+    "med1breath": {
+     "blocks": 11,
+     "n_all": 805,
+     "n_eeg": 749,
+     "n_both": 234
+    },
+    "med2": {
+     "blocks": 11,
+     "n_all": 786,
+     "n_eeg": 754,
+     "n_both": 299
+    },
+    "think1": {
+     "blocks": 11,
+     "n_all": 786,
+     "n_eeg": 733,
+     "n_both": 198
+    },
+    "think2": {
+     "blocks": 11,
+     "n_all": 788,
+     "n_eeg": 720,
+     "n_both": 172
+    }
+   },
+   "meditator": {
+    "med1breath": {
+     "blocks": 9,
+     "n_all": 648,
+     "n_eeg": 599,
+     "n_both": 168
+    },
+    "med2": {
+     "blocks": 9,
+     "n_all": 643,
+     "n_eeg": 613,
+     "n_both": 211
+    },
+    "think1": {
+     "blocks": 9,
+     "n_all": 640,
+     "n_eeg": 590,
+     "n_both": 177
+    },
+    "think2": {
+     "blocks": 9,
+     "n_all": 646,
+     "n_eeg": 583,
+     "n_both": 158
+    }
+   },
+   "control": {
+    "med1breath": {
+     "blocks": 2,
+     "n_all": 157,
+     "n_eeg": 150,
+     "n_both": 66
+    },
+    "med2": {
+     "blocks": 2,
+     "n_all": 143,
+     "n_eeg": 141,
+     "n_both": 88
+    },
+    "think1": {
+     "blocks": 2,
+     "n_all": 146,
+     "n_eeg": 143,
+     "n_both": 21
+    },
+    "think2": {
+     "blocks": 2,
+     "n_all": 142,
+     "n_eeg": 137,
+     "n_both": 14
+    }
+   }
+  },
+  "test": {
+   "all": {
+    "med1breath": {
+     "blocks": 11,
+     "n_all": 816,
+     "n_eeg": 729,
+     "n_both": 303
+    },
+    "med2": {
+     "blocks": 11,
+     "n_all": 795,
+     "n_eeg": 676,
+     "n_both": 273
+    },
+    "think1": {
+     "blocks": 11,
+     "n_all": 801,
+     "n_eeg": 721,
+     "n_both": 167
+    },
+    "think2": {
+     "blocks": 11,
+     "n_all": 787,
+     "n_eeg": 690,
+     "n_both": 190
+    }
+   },
+   "meditator": {
+    "med1breath": {
+     "blocks": 8,
+     "n_all": 599,
+     "n_eeg": 536,
+     "n_both": 244
+    },
+    "med2": {
+     "blocks": 8,
+     "n_all": 575,
+     "n_eeg": 490,
+     "n_both": 200
+    },
+    "think1": {
+     "blocks": 8,
+     "n_all": 580,
+     "n_eeg": 524,
+     "n_both": 153
+    },
+    "think2": {
+     "blocks": 8,
+     "n_all": 570,
+     "n_eeg": 491,
+     "n_both": 142
+    }
+   },
+   "control": {
+    "med1breath": {
+     "blocks": 3,
+     "n_all": 217,
+     "n_eeg": 193,
+     "n_both": 59
+    },
+    "med2": {
+     "blocks": 3,
+     "n_all": 220,
+     "n_eeg": 186,
+     "n_both": 73
+    },
+    "think1": {
+     "blocks": 3,
+     "n_all": 221,
+     "n_eeg": 197,
+     "n_both": 14
+    },
+    "think2": {
+     "blocks": 3,
+     "n_all": 217,
+     "n_eeg": 199,
+     "n_both": 48
+    }
+   }
+  }
+ },
+ "participants": {
+  "sub-002": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 62,
+   "think_both": 20,
+   "med_eeg": 130,
+   "think_eeg": 119
+  },
+  "sub-004": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 23,
+   "think_both": 57,
+   "med_eeg": 130,
+   "think_eeg": 117
+  },
+  "sub-007": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 111,
+   "think_both": 124,
+   "med_eeg": 137,
+   "think_eeg": 142
+  },
+  "sub-008": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 113,
+   "think_both": 78,
+   "med_eeg": 145,
+   "think_eeg": 136
+  },
+  "sub-018": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2"
+   ],
+   "med_both": 120,
+   "think_both": 0,
+   "med_eeg": 147,
+   "think_eeg": 0
+  },
+  "sub-019": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 128,
+   "think_both": 23,
+   "med_eeg": 143,
+   "think_eeg": 140
+  },
+  "sub-020": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 65,
+   "think_both": 115,
+   "med_eeg": 140,
+   "think_eeg": 142
+  },
+  "sub-021": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 79,
+   "think_both": 130,
+   "med_eeg": 137,
+   "think_eeg": 133
+  },
+  "sub-022": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 96,
+   "think_both": 59,
+   "med_eeg": 131,
+   "think_eeg": 132
+  },
+  "sub-023": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 120,
+   "think_both": 100,
+   "med_eeg": 136,
+   "think_eeg": 159
+  },
+  "sub-025": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 17,
+   "think_both": 45,
+   "med_eeg": 126,
+   "think_eeg": 133
+  },
+  "sub-027": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 21,
+   "think_both": 36,
+   "med_eeg": 136,
+   "think_eeg": 135
+  },
+  "sub-041": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 27,
+   "think_both": 12,
+   "med_eeg": 120,
+   "think_eeg": 123
+  },
+  "sub-043": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 45,
+   "think_both": 17,
+   "med_eeg": 122,
+   "think_eeg": 125
+  },
+  "sub-044": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 18,
+   "think_both": 25,
+   "med_eeg": 101,
+   "think_eeg": 95
+  },
+  "sub-045": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 110,
+   "think_both": 65,
+   "med_eeg": 140,
+   "think_eeg": 141
+  },
+  "sub-046": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 20,
+   "think_both": 35,
+   "med_eeg": 129,
+   "think_eeg": 132
+  },
+  "sub-047": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 15,
+   "think_both": 31,
+   "med_eeg": 134,
+   "think_eeg": 126
+  },
+  "sub-049": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 51,
+   "think_both": 76,
+   "med_eeg": 137,
+   "think_eeg": 128
+  },
+  "sub-051": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 11,
+   "think_both": 11,
+   "med_eeg": 135,
+   "think_eeg": 136
+  },
+  "sub-052": {
+   "split": "train",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 101,
+   "think_both": 101,
+   "med_eeg": 138,
+   "think_eeg": 139
+  },
+  "sub-058": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 40,
+   "think_both": 54,
+   "med_eeg": 118,
+   "think_eeg": 131
+  },
+  "sub-060": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 93,
+   "think_both": 96,
+   "med_eeg": 140,
+   "think_eeg": 131
+  },
+  "sub-061": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 101,
+   "think_both": 82,
+   "med_eeg": 134,
+   "think_eeg": 138
+  },
+  "sub-063": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 32,
+   "think_both": 13,
+   "med_eeg": 117,
+   "think_eeg": 106
+  },
+  "sub-064": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 110,
+   "think_both": 99,
+   "med_eeg": 134,
+   "think_eeg": 140
+  },
+  "sub-065": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 44,
+   "think_both": 26,
+   "med_eeg": 159,
+   "think_eeg": 140
+  },
+  "sub-068": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 32,
+   "think_both": 23,
+   "med_eeg": 127,
+   "think_eeg": 121
+  },
+  "sub-069": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 65,
+   "think_both": 24,
+   "med_eeg": 139,
+   "think_eeg": 130
+  },
+  "sub-072": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 47,
+   "think_both": 44,
+   "med_eeg": 121,
+   "think_eeg": 108
+  },
+  "sub-073": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 35,
+   "think_both": 8,
+   "med_eeg": 132,
+   "think_eeg": 126
+  },
+  "sub-074": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 19,
+   "think_both": 64,
+   "med_eeg": 142,
+   "think_eeg": 141
+  },
+  "sub-075": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 75,
+   "think_both": 39,
+   "med_eeg": 137,
+   "think_eeg": 139
+  },
+  "sub-077": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 23,
+   "think_both": 34,
+   "med_eeg": 133,
+   "think_eeg": 137
+  },
+  "sub-078": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 54,
+   "think_both": 20,
+   "med_eeg": 135,
+   "think_eeg": 135
+  },
+  "sub-080": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 46,
+   "think_both": 6,
+   "med_eeg": 140,
+   "think_eeg": 134
+  },
+  "sub-081": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 76,
+   "think_both": 17,
+   "med_eeg": 135,
+   "think_eeg": 139
+  },
+  "sub-083": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 20,
+   "think_both": 112,
+   "med_eeg": 121,
+   "think_eeg": 125
+  },
+  "sub-085": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 43,
+   "think_both": 16,
+   "med_eeg": 141,
+   "think_eeg": 129
+  },
+  "sub-087": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 43,
+   "think_both": 93,
+   "med_eeg": 122,
+   "think_eeg": 119
+  },
+  "sub-088": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 100,
+   "think_both": 121,
+   "med_eeg": 114,
+   "think_eeg": 136
+  },
+  "sub-090": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 70,
+   "think_both": 69,
+   "med_eeg": 137,
+   "think_eeg": 118
+  },
+  "sub-091": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 45,
+   "think_both": 68,
+   "med_eeg": 131,
+   "think_eeg": 136
+  },
+  "sub-092": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 58,
+   "think_both": 33,
+   "med_eeg": 130,
+   "think_eeg": 141
+  },
+  "sub-094": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 79,
+   "think_both": 38,
+   "med_eeg": 120,
+   "think_eeg": 108
+  },
+  "sub-095": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 46,
+   "think_both": 41,
+   "med_eeg": 109,
+   "think_eeg": 109
+  },
+  "sub-096": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 84,
+   "think_both": 37,
+   "med_eeg": 141,
+   "think_eeg": 118
+  },
+  "sub-097": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 23,
+   "think_both": 56,
+   "med_eeg": 126,
+   "think_eeg": 133
+  },
+  "sub-001": {
+   "split": "val",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 38,
+   "think_both": 63,
+   "med_eeg": 133,
+   "think_eeg": 136
+  },
+  "sub-006": {
+   "split": "val",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 40,
+   "think_both": 19,
+   "med_eeg": 146,
+   "think_eeg": 137
+  },
+  "sub-024": {
+   "split": "val",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 14,
+   "think_both": 27,
+   "med_eeg": 135,
+   "think_eeg": 116
+  },
+  "sub-026": {
+   "split": "val",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 66,
+   "think_both": 9,
+   "med_eeg": 155,
+   "think_eeg": 141
+  },
+  "sub-055": {
+   "split": "val",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 88,
+   "think_both": 26,
+   "med_eeg": 136,
+   "think_eeg": 139
+  },
+  "sub-059": {
+   "split": "val",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 52,
+   "think_both": 18,
+   "med_eeg": 136,
+   "think_eeg": 120
+  },
+  "sub-067": {
+   "split": "val",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 22,
+   "think_both": 7,
+   "med_eeg": 139,
+   "think_eeg": 127
+  },
+  "sub-071": {
+   "split": "val",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 15,
+   "think_both": 22,
+   "med_eeg": 131,
+   "think_eeg": 134
+  },
+  "sub-076": {
+   "split": "val",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 76,
+   "think_both": 107,
+   "med_eeg": 126,
+   "think_eeg": 139
+  },
+  "sub-079": {
+   "split": "val",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 73,
+   "think_both": 39,
+   "med_eeg": 140,
+   "think_eeg": 136
+  },
+  "sub-084": {
+   "split": "val",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 49,
+   "think_both": 33,
+   "med_eeg": 126,
+   "think_eeg": 128
+  },
+  "sub-005": {
+   "split": "test",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 38,
+   "think_both": 3,
+   "med_eeg": 118,
+   "think_eeg": 109
+  },
+  "sub-028": {
+   "split": "test",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 56,
+   "think_both": 17,
+   "med_eeg": 119,
+   "think_eeg": 133
+  },
+  "sub-042": {
+   "split": "test",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 46,
+   "think_both": 31,
+   "med_eeg": 132,
+   "think_eeg": 132
+  },
+  "sub-053": {
+   "split": "test",
+   "group": "control",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 30,
+   "think_both": 14,
+   "med_eeg": 128,
+   "think_eeg": 131
+  },
+  "sub-062": {
+   "split": "test",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 63,
+   "think_both": 30,
+   "med_eeg": 142,
+   "think_eeg": 138
+  },
+  "sub-070": {
+   "split": "test",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 64,
+   "think_both": 97,
+   "med_eeg": 131,
+   "think_eeg": 138
+  },
+  "sub-082": {
+   "split": "test",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 61,
+   "think_both": 57,
+   "med_eeg": 132,
+   "think_eeg": 114
+  },
+  "sub-086": {
+   "split": "test",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 100,
+   "think_both": 16,
+   "med_eeg": 135,
+   "think_eeg": 131
+  },
+  "sub-089": {
+   "split": "test",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 11,
+   "think_both": 27,
+   "med_eeg": 124,
+   "think_eeg": 130
+  },
+  "sub-093": {
+   "split": "test",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 24,
+   "think_both": 15,
+   "med_eeg": 113,
+   "think_eeg": 116
+  },
+  "sub-098": {
+   "split": "test",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 83,
+   "think_both": 50,
+   "med_eeg": 131,
+   "think_eeg": 139
+  }
+ },
+ "flagged": {
+  "sub-018": {
+   "split": "train",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2"
+   ],
+   "med_both": 120,
+   "think_both": 0,
+   "med_eeg": 147,
+   "think_eeg": 0
+  },
+  "sub-005": {
+   "split": "test",
+   "group": "meditator",
+   "tasks": [
+    "med1breath",
+    "med2",
+    "think1",
+    "think2"
+   ],
+   "med_both": 38,
+   "think_both": 3,
+   "med_eeg": 118,
+   "think_eeg": 109
+  }
+ },
+ "missing_blocks": [
+  {
+   "split": "train",
+   "sub": "sub-018",
+   "task": "think1",
+   "group": "meditator",
+   "exists": false
+  },
+  {
+   "split": "train",
+   "sub": "sub-018",
+   "task": "think2",
+   "group": "meditator",
+   "exists": false
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "description": "Experiment 2, Stage 2a: LoRA fine-tuning of universal-brain-small for meditation (1) vs thinking (0) classification from 8-s EEG windows.\nSplit: splits/all70_stratified_split.json (48/11/11, zero overlap asserted).  Train on eeg_clean & resp_clean windows of the 48 training participants (5,349); model selection on validation ROC-AUC (903 windows).\nLoRA r=8, alpha=16, dropout=0.05 on wq, wk, wv, wo; linear head on the channel- and patch-mean token (the E2 pooling).  BCEWithLogitsLoss with pos_weight = n_neg/n_pos (train).\nAdamW lr 1e-4 (LoRA) / 1e-3 (head), weight decay 1e-2, 5% linear warmup + cosine, grad clip 1.0, batch 8, max 6 epochs, early stopping patience 2 on validation AUC.\nWindow order = results/exp23_features.npz (all eeg_clean windows).  Writes results/exp2_lora_best.pt, results/exp2_lora_train.json, results/exp2_lora_preds.npz (logits for train clean, val and test eeg_clean windows; NaN elsewhere).\nRun from ~/fm-finetune/ubm.",
+ "created": "2026-12-13 15:37:02 GMT",
+ "torch": "2.15.0",
+ "platform": "macOS-27.2.1-arm64-arm-64bit",
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6125294667722933,
+   "train_subset_auc": 0.7502559207956045,
+   "train_subset_bal_acc": 0.6458797988240007,
+   "val_auc": 0.5261041529334212,
+   "val_bal_acc": 0.5271259063941991,
+   "train_s": 638.5,
+   "epoch_s": 702.9,
+   "lr_lora_end": 9.631518093238945e-05,
+   "nonfinite_grad_tensors": 0
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.5206430846844732,
+   "train_subset_auc": 0.8331346959364229,
+   "train_subset_bal_acc": 0.7530698132149092,
+   "val_auc": 0.5582171289488362,
+   "val_bal_acc": 0.5334186907357639,
+   "train_s": 639.2,
+   "epoch_s": 703.6,
+   "lr_lora_end": 7.959545858760546e-05,
+   "nonfinite_grad_tensors": 0
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.4296348363450646,
+   "train_subset_auc": 0.9012368268788542,
+   "train_subset_bal_acc": 0.8245298228088482,
+   "val_auc": 0.5443943004918614,
+   "val_bal_acc": 0.4812281324476446,
+   "train_s": 637.6,
+   "epoch_s": 701.9,
+   "lr_lora_end": 5.41138454834884e-05,
+   "nonfinite_grad_tensors": 0
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.3491770452325565,
+   "train_subset_auc": 0.9320660102566132,
+   "train_subset_bal_acc": 0.8488237534060956,
+   "val_auc": 0.5527914405963186,
+   "val_bal_acc": 0.5308605040312357,
+   "train_s": 640.6,
+   "epoch_s": 704.8,
+   "lr_lora_end": 2.7414306844600417e-05,
+   "nonfinite_grad_tensors": 0
+  }
+ ],
+ "best": {
+  "val_auc": 0.5582171289488362,
+  "epoch": 2
+ },
+ "steps": 2676,
+ "steps_per_epoch": 669,
+ "warmup_steps": 200,
+ "pos_weight": 0.8728991596638656,
+ "trainable_lora_params": 294912,
+ "head_params": 385,
+ "window_counts": {
+  "train": 5349,
+  "val": 903,
+  "test": 933,
+  "val_eeg": 2956,
+  "test_eeg": 2816
+ },
+ "val_clean": {
+  "auc": 0.5582171289488362,
+  "bal_acc": 0.5334186907357639
+ },
+ "test_clean_window": {
+  "auc": 0.4322478991596639,
+  "bal_acc": 0.45450367647058826
+ },
+ "runtime_min": 53.75,
+ "nonfinite_grad_tensors_checked_every_25_steps": 0
+}
