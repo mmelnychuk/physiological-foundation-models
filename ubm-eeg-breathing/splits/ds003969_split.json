@@ -1,0 +1,1379 @@
+{
+ "dataset": "OpenNeuro ds003969 (Delorme et al., Meditation vs thinking task, CC0)",
+ "seed": 20261211,
+ "created": "2026-12-11",
+ "method": "Participant-level split; no participant appears in more than one split. Within each Resp stratum, stratified by meditation group (htr, ctr, tm, vip, sny) with largest-remainder allocation; participants shuffled with random.Random(seed) after sorting by ID. Complete-Resp stratum (73): 51 train / 11 val / 11 test. EEG-only stratum (24): 16 train / 4 val / 4 test.",
+ "notes": [
+  "sub-018 has a Resp channel in med1breath and med2 only (think1 and think2 have none). It is placed in TRAIN on purpose, so that val and test contain only participants with Resp in all four blocks and therefore balanced meditation and thinking Resp pairs. In train, use its Resp blocks for Resp experiments (partial belt data used as available, per Michael 11 Dec 2026) and all four blocks for EEG-only experiments.",
+  "24 participants (sub-003, 009-017, 029-040, 056, 057) have no Resp channel in any block (73-channel files). They are split separately so EEG-only experiments can use all 98 participants with no participant leakage. Their groups are htr, ctr and tm only, so vip and sny appear only in the Resp-complete stratum.",
+  "Resp availability is confounded with group (htr 13/24 and ctr 19/31 complete, tm 2/4, vip 19/19, sny 20/20): treat group effects in Resp experiments with caution.",
+  "Metadata only: participant IDs, group and per-block Resp availability; no raw data.",
+  "The 4 'tm' participants are all in train (too few to stratify across splits): no tm participant in val or test."
+ ],
+ "counts": {
+  "resp_complete": {
+   "train": 51,
+   "val": 11,
+   "test": 11
+  },
+  "resp_partial": {
+   "train": 1,
+   "val": 0,
+   "test": 0
+  },
+  "eeg_only": {
+   "train": 16,
+   "val": 4,
+   "test": 4
+  }
+ },
+ "counts_by_group": {
+  "ctr|resp_complete": {
+   "train": 13,
+   "val": 3,
+   "test": 3
+  },
+  "ctr|eeg_only": {
+   "train": 8,
+   "val": 2,
+   "test": 2
+  },
+  "htr|resp_complete": {
+   "train": 9,
+   "val": 2,
+   "test": 2
+  },
+  "htr|resp_partial": {
+   "train": 1,
+   "val": 0,
+   "test": 0
+  },
+  "htr|eeg_only": {
+   "train": 6,
+   "val": 2,
+   "test": 2
+  },
+  "sny|resp_complete": {
+   "train": 14,
+   "val": 3,
+   "test": 3
+  },
+  "tm|resp_complete": {
+   "train": 2,
+   "val": 0,
+   "test": 0
+  },
+  "tm|eeg_only": {
+   "train": 2,
+   "val": 0,
+   "test": 0
+  },
+  "vip|resp_complete": {
+   "train": 13,
+   "val": 3,
+   "test": 3
+  }
+ },
+ "lists": {
+  "train": {
+   "resp_complete_and_partial": [
+    "sub-002",
+    "sub-004",
+    "sub-005",
+    "sub-006",
+    "sub-007",
+    "sub-008",
+    "sub-018",
+    "sub-019",
+    "sub-021",
+    "sub-022",
+    "sub-026",
+    "sub-027",
+    "sub-041",
+    "sub-042",
+    "sub-043",
+    "sub-044",
+    "sub-045",
+    "sub-047",
+    "sub-048",
+    "sub-052",
+    "sub-053",
+    "sub-054",
+    "sub-055",
+    "sub-058",
+    "sub-059",
+    "sub-061",
+    "sub-064",
+    "sub-065",
+    "sub-066",
+    "sub-067",
+    "sub-069",
+    "sub-071",
+    "sub-072",
+    "sub-073",
+    "sub-075",
+    "sub-076",
+    "sub-077",
+    "sub-078",
+    "sub-079",
+    "sub-080",
+    "sub-082",
+    "sub-083",
+    "sub-084",
+    "sub-086",
+    "sub-088",
+    "sub-089",
+    "sub-090",
+    "sub-092",
+    "sub-093",
+    "sub-094",
+    "sub-097",
+    "sub-098"
+   ],
+   "eeg_only": [
+    "sub-009",
+    "sub-011",
+    "sub-014",
+    "sub-015",
+    "sub-016",
+    "sub-017",
+    "sub-030",
+    "sub-031",
+    "sub-032",
+    "sub-033",
+    "sub-037",
+    "sub-038",
+    "sub-039",
+    "sub-040",
+    "sub-056",
+    "sub-057"
+   ],
+   "all_98": [
+    "sub-002",
+    "sub-004",
+    "sub-005",
+    "sub-006",
+    "sub-007",
+    "sub-008",
+    "sub-009",
+    "sub-011",
+    "sub-014",
+    "sub-015",
+    "sub-016",
+    "sub-017",
+    "sub-018",
+    "sub-019",
+    "sub-021",
+    "sub-022",
+    "sub-026",
+    "sub-027",
+    "sub-030",
+    "sub-031",
+    "sub-032",
+    "sub-033",
+    "sub-037",
+    "sub-038",
+    "sub-039",
+    "sub-040",
+    "sub-041",
+    "sub-042",
+    "sub-043",
+    "sub-044",
+    "sub-045",
+    "sub-047",
+    "sub-048",
+    "sub-052",
+    "sub-053",
+    "sub-054",
+    "sub-055",
+    "sub-056",
+    "sub-057",
+    "sub-058",
+    "sub-059",
+    "sub-061",
+    "sub-064",
+    "sub-065",
+    "sub-066",
+    "sub-067",
+    "sub-069",
+    "sub-071",
+    "sub-072",
+    "sub-073",
+    "sub-075",
+    "sub-076",
+    "sub-077",
+    "sub-078",
+    "sub-079",
+    "sub-080",
+    "sub-082",
+    "sub-083",
+    "sub-084",
+    "sub-086",
+    "sub-088",
+    "sub-089",
+    "sub-090",
+    "sub-092",
+    "sub-093",
+    "sub-094",
+    "sub-097",
+    "sub-098"
+   ]
+  },
+  "val": {
+   "resp_complete_and_partial": [
+    "sub-001",
+    "sub-023",
+    "sub-028",
+    "sub-046",
+    "sub-051",
+    "sub-068",
+    "sub-070",
+    "sub-074",
+    "sub-087",
+    "sub-091",
+    "sub-095"
+   ],
+   "eeg_only": [
+    "sub-012",
+    "sub-013",
+    "sub-034",
+    "sub-036"
+   ],
+   "all_98": [
+    "sub-001",
+    "sub-012",
+    "sub-013",
+    "sub-023",
+    "sub-028",
+    "sub-034",
+    "sub-036",
+    "sub-046",
+    "sub-051",
+    "sub-068",
+    "sub-070",
+    "sub-074",
+    "sub-087",
+    "sub-091",
+    "sub-095"
+   ]
+  },
+  "test": {
+   "resp_complete_and_partial": [
+    "sub-020",
+    "sub-024",
+    "sub-025",
+    "sub-049",
+    "sub-050",
+    "sub-060",
+    "sub-062",
+    "sub-063",
+    "sub-081",
+    "sub-085",
+    "sub-096"
+   ],
+   "eeg_only": [
+    "sub-003",
+    "sub-010",
+    "sub-029",
+    "sub-035"
+   ],
+   "all_98": [
+    "sub-003",
+    "sub-010",
+    "sub-020",
+    "sub-024",
+    "sub-025",
+    "sub-029",
+    "sub-035",
+    "sub-049",
+    "sub-050",
+    "sub-060",
+    "sub-062",
+    "sub-063",
+    "sub-081",
+    "sub-085",
+    "sub-096"
+   ]
+  }
+ },
+ "subjects": {
+  "sub-001": {
+   "group": "htr",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-002": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-003": {
+   "group": "htr",
+   "split": "test",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-004": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-005": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-006": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-007": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-008": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-009": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-010": {
+   "group": "htr",
+   "split": "test",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-011": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-012": {
+   "group": "htr",
+   "split": "val",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-013": {
+   "group": "htr",
+   "split": "val",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-014": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-015": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-016": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-017": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-018": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_partial",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-019": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-020": {
+   "group": "htr",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-021": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-022": {
+   "group": "htr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-023": {
+   "group": "htr",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-024": {
+   "group": "htr",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-025": {
+   "group": "ctr",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-026": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-027": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-028": {
+   "group": "ctr",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-029": {
+   "group": "ctr",
+   "split": "test",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-030": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-031": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-032": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-033": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-034": {
+   "group": "ctr",
+   "split": "val",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-035": {
+   "group": "ctr",
+   "split": "test",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-036": {
+   "group": "ctr",
+   "split": "val",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-037": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-038": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-039": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-040": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-041": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-042": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-043": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-044": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-045": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-046": {
+   "group": "ctr",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-047": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-048": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-049": {
+   "group": "ctr",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-050": {
+   "group": "ctr",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-051": {
+   "group": "ctr",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-052": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-053": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-054": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-055": {
+   "group": "ctr",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-056": {
+   "group": "tm",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-057": {
+   "group": "tm",
+   "split": "train",
+   "resp_stratum": "eeg_only",
+   "resp_blocks": {
+    "med1breath": false,
+    "med2": false,
+    "think1": false,
+    "think2": false
+   }
+  },
+  "sub-058": {
+   "group": "tm",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-059": {
+   "group": "tm",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-060": {
+   "group": "vip",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-061": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-062": {
+   "group": "vip",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-063": {
+   "group": "vip",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-064": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-065": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-066": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-067": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-068": {
+   "group": "vip",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-069": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-070": {
+   "group": "vip",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-071": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-072": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-073": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-074": {
+   "group": "vip",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-075": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-076": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-077": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-078": {
+   "group": "vip",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-079": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-080": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-081": {
+   "group": "sny",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-082": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-083": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-084": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-085": {
+   "group": "sny",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-086": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-087": {
+   "group": "sny",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-088": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-089": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-090": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-091": {
+   "group": "sny",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-092": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-093": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-094": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-095": {
+   "group": "sny",
+   "split": "val",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-096": {
+   "group": "sny",
+   "split": "test",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-097": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  },
+  "sub-098": {
+   "group": "sny",
+   "split": "train",
+   "resp_stratum": "resp_complete",
+   "resp_blocks": {
+    "med1breath": true,
+    "med2": true,
+    "think1": true,
+    "think2": true
+   }
+  }
+ }
+}

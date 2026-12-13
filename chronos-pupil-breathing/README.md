@@ -1,5 +1,7 @@
 # Forecasting resting pupil size with Chronos-2: does breathing help?
 
+**Paper (PDF):** [`paper/study_A_chronos_pupil_breathing.pdf`](paper/study_A_chronos_pupil_breathing.pdf) (source: `paper/make_study_A_pdf.py`)
+
 This repository contains a small, self-contained study of time-series foundation-model fine-tuning on physiological data. It asks two questions:
 
 1. Can Low-Rank Adaptation (LoRA) fine-tuning of Amazon Chronos-2 forecast the next 3 seconds of resting pupil size from the preceding 32 seconds?
@@ -151,6 +153,7 @@ analysis/     scripts (preprocessing, split loading, models, metrics, figures)
 splits/       participant split (identifiers only)
 results/      summary JSON and text files (no forecast arrays, no checkpoints)
 figs/         figures
+paper/        the PDF write-up and the script that builds it
 download_kluger.py   fetches the public data from OSF
 ```
 
